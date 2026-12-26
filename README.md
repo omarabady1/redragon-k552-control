@@ -70,6 +70,10 @@ To run the tests:
 powershell -ExecutionPolicy Bypass -File tests\run.ps1
 ```
 
+## License
+
+[MIT](LICENSE)
+
 ---
 
 This is an unofficial project. It isn't made or endorsed by Redragon, and the dragon icon is an original drawing, not Redragon's logo.
