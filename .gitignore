@@ -1,0 +1,5 @@
+# built by build.ps1 and tests/run.ps1
+/build/
+*.exe
+# your own key settings
+settings.json
